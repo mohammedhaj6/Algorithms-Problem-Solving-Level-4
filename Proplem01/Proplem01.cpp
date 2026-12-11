@@ -62,7 +62,6 @@ string numberToText(int number) {
 
         return "One Million " + numberToText(number % 1000000);
 
-
     }
 
 
