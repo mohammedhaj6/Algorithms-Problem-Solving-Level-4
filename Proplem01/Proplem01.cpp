@@ -63,7 +63,22 @@ string numberToText(int number) {
         return "One Million " + numberToText(number % 1000000);
 
     }
+    else if (number >= 2000000 && number <= 999999999) {
 
+        return numberToText(number / 1000000) + "Millions " +
+            numberToText(number % 1000000);
+
+    }
+    else if (number >= 1000000000 && number <= 1999999999) {
+
+        return "One Billion " + numberToText(number %
+            1000000000);
+    }
+    else
+    {
+        return numberToText(number / 1000000000) + "Billions " +
+            numberToText(number % 1000000000);
+    }
 
 
 
